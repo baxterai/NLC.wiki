@@ -17,7 +17,7 @@ Compile NLC.exe
 		ensure only #define COMPILE_NLC is uncommented
 	copy makefile.NLC makefile
 	./clear.bat (rm *.o)
-	make / compileNLC.bat
+	make
 
 	(Windows Only)
 	open SHAREDglobalDefs.h
