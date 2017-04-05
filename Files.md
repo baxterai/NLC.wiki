@@ -40,23 +40,8 @@ Project files do not include source (which should be downloaded separately and e
 
 Documentation
 ---------
-Source documentation has been automatically generated using OpenCS (Code Structure Viewer).
 
 * [NLCSoftwareDocumentation-03October2016aDRAFT.pdf](https://sourceforge.net/projects/opennlc/files/documentation/NLCSoftwareDocumentation-03October2016aDRAFT.pdf) - NLC Software Documentation DRAFT (03 October 2016)
-* [OpenNLCsourceAutoDocumentationBasicList-03October2016-html.zip](https://sourceforge.net/projects/opennlc/files/documentation/OpenNLCsourceAutoDocumentationBasicList-03October2016-html.zip) - OpenNLC documentation - Basic Function Content (03 October 2016)
-* [OpenNLCsourceAutoDocumentationDetailedList-03October2016-html.zip](https://sourceforge.net/projects/opennlc/files/documentation/OpenNLCsourceAutoDocumentationDetailedList-03October2016-html.zip) - OpenNLC documentation - Detailed Function Content (03 October 2016)
-* [OpenNLCsourceAutoDocumentationBasicClassList-03October2016-html.zip](https://sourceforge.net/projects/opennlc/files/documentation/OpenNLCsourceAutoDocumentationBasicClassList-03October2016-html.zip) - OpenNLC documentation - Basic Class Content (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/opennlc/files/documentation/README.txt) - Copyright information
-
-
-Code Structure
----------
-
-* [OpenNLC-03October2016-codeStructure.svg.zip](https://sourceforge.net/projects/opennlc/files/codeStructure/OpenNLC-03October2016-codeStructure.svg.zip) - OpenNLC Code Structure (03 October 2016)
-* [OpenNLC-03October2016-codeStructure.pdf](https://sourceforge.net/projects/opennlc/files/codeStructure/OpenNLC-03October2016-codeStructure.pdf) - OpenNLC Code Structure (03 October 2016)
-* [OpenNLC-03October2016-codeStructure-withFunctions.svg.zip](https://sourceforge.net/projects/opennlc/files/codeStructure/OpenNLC-03October2016-codeStructure-withFunctions.svg.zip) - OpenNLC Code Structure - with Functions (03 October 2016)
-* [OpenNLC-03October2016-codeStructure-withFunctions.pdf](https://sourceforge.net/projects/opennlc/files/codeStructure/OpenNLC-03October2016-codeStructure-withFunctions.pdf) - OpenNLC Code Structure - with Functions (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/opennlc/files/codeStructure/README.txt) - Copyright information
 
 
 Examples
