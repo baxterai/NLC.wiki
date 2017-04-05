@@ -9,13 +9,13 @@ OpenNLC requires all of GIA's dependencies to be pre-installed (see opengia.net 
 OpenNLC Compilation
 =================================
 
-Compile NLC.exe
+Compile OpenNLC.exe
 
 	(Linux Only)
 	open SHAREDglobalDefs.h,
 		ensure #define LINUX is added
 		ensure only #define COMPILE_NLC is uncommented
-	copy makefile.NLC makefile
+	copy makefile.OpenNLC makefile
 	./clear.bat (rm *.o)
 	make
 
