@@ -12,7 +12,7 @@ See the [[License]] wiki page for further information on OpenNLC licensing inclu
 Dependencies
 ---------
 
-OpenNLC requires a number of dependencies (all of GIA's dependencies), and their installation instructions are provided on the [[Dependencies]] and [OpenGIA Dependencies](https://sourceforge.net/p/opengia/wiki/Dependencies) wiki page. See opengia.net for more information.
+OpenNLC requires a number of dependencies (all of GIA's dependencies), and their installation instructions are provided on the [[Dependencies]] and [OpenGIA Dependencies](https://sourceforge.net/p/opengia/wiki/Dependencies) wiki page. Optional dependencies for OpenGIA are found on the [OpenGIA Files](https://sourceforge.net/p/opengia/wiki/Files) wiki page. See opengia.net for more information.
 
 
 Source
