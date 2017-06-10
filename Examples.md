@@ -19,23 +19,23 @@ Linux EL5/EL6/EL7/UB14/UB16:
 
 Examples using NLP input from Relex;
 
-	./OpenNLC.exe -lrp -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -itxt inputText.txt -oall semanticNet -nlprelation 0 -nlpfeature 0 -nlprelationq 0 -nlpfeatureq 0 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2015-04-20" -notshow
-	./OpenNLC.exe -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -ilist -itxt NLCfunctionList.txt -oall semanticNet -nlprelation 0 -nlpfeature 0 -nlprelationq 0 -nlpfeatureq 0 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2015-04-20" -notshow
-	./OpenNLC.exe -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -ilist -itxt NLCfunctionList.txt -oall semanticNet -nlprelation 0 -nlpfeature 0 -nlprelationq 0 -nlpfeatureq 0 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2015-04-20" -notshow
+	./OpenNLC.exe -lrp -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -inlc inputText.nlc -oall semanticNet -nlprelation 0 -nlpfeature 0 -nlprelationq 0 -nlpfeatureq 0 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2016-10-31" -notshow
+	./OpenNLC.exe -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -inlcp inputFileList.nlcp -oall semanticNet -nlprelation 0 -nlpfeature 0 -nlprelationq 0 -nlpfeatureq 0 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2016-10-31" -notshow
+	./OpenNLC.exe -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -inlcp inputFileList.nlcp -oall semanticNet -nlprelation 0 -nlpfeature 0 -nlprelationq 0 -nlpfeatureq 0 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2016-10-31" -notshow
 
 Examples using NLP input from Stanford Parser + Stanford Core NLP;
 
-	./OpenNLC.exe -lrp -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -itxt inputText.txt -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2015-04-20" -notshow
-	./OpenNLC.exe -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -ilist -itxt NLCfunctionList.txt -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2015-04-20" -notshow
-	./OpenNLC.exe -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -itxt inputText.txt -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2015-04-20" -notshow
+	./OpenNLC.exe -lrp -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -inlc inputText.nlc -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2016-10-31" -notshow
+	./OpenNLC.exe -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -inlcp inputFileList.nlcp -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2016-10-31" -notshow
+	./OpenNLC.exe -lrpfolder "/home/systemusername/source/LRPdata" -ipreprocess -inlc inputText.nlc -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "/home/systemusername/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "/home/systemusername/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "/home/systemusername/stanford/parser/stanford-parser-full-2016-10-31" -notshow
 
 Windows XP/7/8/10:
 
 Examples using NLP input from Stanford Parser + Stanford Core NLP;
 
-	OpenNLC.exe -lrp -lrpfolder "C:/Files/source/LRPdata" -ipreprocess -itxt inputText.txt -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "C:/Files/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "C:/Files/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "C:/Files/stanford/parser/stanford-parser-full-2015-04-20" -notshow
-	OpenNLC.exe -lrpfolder "C:/Files/source/LRPdata" -ipreprocess -ilist -itxt NLCfunctionList.txt -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "C:/Files/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "C:/Files/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "C:/Files/stanford/parser/stanford-parser-full-2015-04-20" -notshow
-	OpenNLC.exe -lrpfolder "C:/Files/source/LRPdata" -ipreprocess -itxt inputText.txt -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "C:/Files/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "C:/Files/stanford/coreNLP/stanford-corenlp-full-2015-04-20" -nlpstanfordparserfolder "C:/Files/stanford/parser/stanford-parser-full-2015-04-20" -notshow
+	OpenNLC.exe -lrp -lrpfolder "C:/Files/source/LRPdata" -ipreprocess -inlc inputText.nlc -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "C:/Files/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "C:/Files/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "C:/Files/stanford/parser/stanford-parser-full-2016-10-31" -notshow
+	OpenNLC.exe -lrpfolder "C:/Files/source/LRPdata" -ipreprocess -inlcp inputFileList.nlcp -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "C:/Files/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "C:/Files/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "C:/Files/stanford/parser/stanford-parser-full-2016-10-31" -notshow
+	OpenNLC.exe -lrpfolder "C:/Files/source/LRPdata" -ipreprocess -inlc inputText.nlc -oall semanticNet -nlprelation 2 -nlpfeature 1 -nlprelationq 2 -nlpfeatureq 1 -nlprelexfolder "C:/Files/relex/relex-1.4.0" -nlpstanfordcorenlpfolder "C:/Files/stanford/coreNLP/stanford-corenlp-full-2016-10-31" -nlpstanfordparserfolder "C:/Files/stanford/parser/stanford-parser-full-2016-10-31" -notshow
 
 
 
@@ -46,12 +46,9 @@ Formal Usage
 
 	where options are any of the following
 
-	-itxt [string]     : plain text .txt input filename to be parsed by the NLP parser (def: inputText.txt)
-	-ionlprel [string] : NLP dependency relation parser .xml intermediary input/output filename (def: inputNLPrelation.xml)
-	-ionlptag [string] : NLP feature tag parser .xml intermediary input/output filename (def: inputNLPfeature.xml)
-	-ixml [string]     : semantic network definition .xml input filename (def: semanticNet.xml)
+	-inlc [string]     : plain text .txt input filename to be parsed by the NLC/GIA (def: inputText.nlc)
 	#ifdef NLC_SUPPORT_INPUT_FUNCTION_LISTS_EXPLICIT_FROM_DEDICATED_FILE
-	-ilist             : all input files (itxt, ionlprel, ionlptag, ixml) will be treated as file lists (new line delimited) referencing NLC function names ([functionSubject#]functionName)[+functionObject])
+	-inlcp [string]	   : file list (new line delimited) referencing nlc file names (def: inputFileList.nlcp)
 	#endif
 	#ifdef NLC_USE_PREPROCESSOR
 	-ipreprocess	   : itxt input file will be preprocessed, supporting condition block indentation (eg if the ball is red\\n\\tthe stars are bright\\n\\tthe cat is happy) and multiple functions (delimited by 'function [functionSubject#]functionName)[+functionObject]
@@ -61,6 +58,8 @@ Formal Usage
 	-apisourcefolder [string]  : location of third party API source code (def: /home/systemusername/source/doxygen)"
 	-apiclasslist [string]     : third party API class list (def: apiClassList.txt)"
 	#endif	
+	-onlprel [string]  : NLP dependency relation parser .xml intermediary input/output filename (def: inputNLPrelation.xml)
+	-onlptag [string]  : NLP feature tag parser .xml intermediary input/output filename (def: inputNLPfeature.xml)
 	-oxml [string]     : semantic network definition .xml output filename (def: semanticNet.xml)
 	-ocxl [string]     : semantic network display .cxl vector graphics output filename (def: semanticNet.cxl)
 	-osvg [string]     : semantic network display .svg 2D vector graphics output filename (def: semanticNet.svg)
@@ -77,9 +76,9 @@ Formal Usage
 	#ifdef GIA_USE_DATABASE
 	-dbread            : read from database (GIA knowledge base) [improves referencing capacity]
 	-dbwrite           : write to database (GIA knowledge base) [saves knowledge]
-	-dbfolder          : database base folder path (def: /home/systemusername/source/GIAKBdatabase) {for older versions add trailing '/'}
+	-dbfolder          : database base folder path (def: /home/systemusername/source/GIAKBdatabase)
 	#endif
-	#ifdef GIA_SAVE_SEMANTIC_RELATIONS_FOR_GIA2_SEMANTIC_PARSER
+	#ifdef GIA_SEMANTIC_PARSER
 	-dbsemanticparserfolder    : direct semantic parser (corpus or optimised) database base folder path (def: /home/systemusername/source/GIAsemanticparserdatabase)"
 	#endif
 	#ifdef GIA_PREPROCESSOR
@@ -93,8 +92,11 @@ Formal Usage
 	
 	-inputfolder [string]              : input directory name for input files (def: same as exe)
 	-nlprelexfolder [string]           : directory name for Relex (def: same as exe)
-	-nlpstanfordcorenlpfolder [string] : directory name for Stanford Parser (def: same as nlprelexefolder)
-	-nlpstanfordparserfolder [string]  : directory name for Stanford CoreNLP (def: same as nlprelexefolder)
+	-nlpstanfordcorenlpfolder [string] : directory name for Stanford Parser (def: same as exe)
+	-nlpstanfordparserfolder [string]  : directory name for Stanford CoreNLP (def: same as exe)
+	#ifdef GIA_NLP_CLIENT_SERVER
+	-nlpclient                         : execute NLP as client (requires server to be already started)"
+	#endif
 	-outputfolder [string]             : output directory name for temporary and output files (def: same as exe)
 
 	-version           : print version
