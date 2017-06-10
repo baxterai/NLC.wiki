@@ -23,19 +23,11 @@ Source includes Linux makefiles, but for Windows compilation, see 'Microsoft Vis
 * [LICENSE.txt](https://github.com/baxterai/openNLC/tree/master/NLC/LICENSE.txt) - GNU Affero General Public License (version 3)
 
 
-Binaries
----------
-Linux use may require recompilation for internal dependencies. Windows binary may require [Microsoft Visual C++ 2010 Redistributable Package (x86)](http://www.microsoft.com/en-au/download/details.aspx?id=5555). Binaries require [GIArules.xml](https://sourceforge.net/projects/opengia/files/release-27July2015/OpenGIA-21August2015a-source.zip) and [NLCrules.xml](https://sourceforge.net/projects/opennlc/files/release-03October2016/OpenNLC-03October2016a-source.zip) from their corresponding source release to be placed in the working folder (e.g. folder containing OpenNLC.exe).
-
-* [OpenNLC-03October2016a-binary-linux-x86_64.zip](https://sourceforge.net/projects/opennlc/files/release-03October2016/OpenNLC-03October2016a-binary-linux-x86_64.zip) - OpenNLC Linux binary - x86_64 (03 October 2016)
-* [OpenNLC-03October2016a-binary-windows-32bit.zip](https://sourceforge.net/projects/opennlc/files/release-03October2016/OpenNLC-03October2016a-binary-windows-32bit.zip) - OpenNLC Windows binary - 32bit (03 October 2016)
-
-
 Microsoft Visual C++ Project Files
 ---------
-Project files do not include source (which should be downloaded separately and extracted side by side with the project).
+Project files do not include source (which should be downloaded separately and extracted side by side with the project). Binaries require GIArules.xml and NLCrules.xml from their corresponding source release to be placed in the input folder (e.g. folder containing OpenNLC.exe).
 
-* [OpenNLC-03October2016-VC++2010Project.zip](https://sourceforge.net/projects/opennlc/files/release-03October2016/OpenNLC-03October2016-VC++2010Project.zip) - OpenNLC VC++ 2010 Project (03 October 2016)
+* [OpenNLC-19May2017-VC++2010Project.zip](https://sourceforge.net/projects/opennlc/files/IDE/OpenNLC-19May2017-VC++2010Project.zip) - OpenNLC VC++ 2010 Project (19 May 2017)
 
 
 Documentation
