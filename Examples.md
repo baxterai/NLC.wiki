@@ -61,7 +61,7 @@ Formal Usage
 	-oppm [string]     : semantic network display .ppm raster graphics output filename (def: semanticNet.ppm)
 	-ocff [string]     : NLP parser generated .cff output filename (def: outputNLP.cff)
 	-oall [string]     : semantic network display xml/.svg/.ldr/.ppm default generic output filename (def: semanticNet)
-	-notshow           : do not display output in opengl
+	-show              : display output in opengl
 	-width [int]       : raster graphics width in pixels (def: 640)
 	-height [int]      : raster graphics height in pixels (def: 480)
 	-nlprelation [int] : NLP dependency relation parser to be executed by GIA (0 - Relex, 1 - Stanford Core NLP, 2 - Stanford Parser [def])
